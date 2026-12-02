@@ -1,6 +1,7 @@
 from dataclasses import dataclass
 from datetime import date
 from decimal import Decimal
+
 from expense_tracker.domain.exceptions import BusinessRuleError
 from expense_tracker.domain.rules import MAX_EXPENSE_AMOUNT, Category
 
