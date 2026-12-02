@@ -18,7 +18,7 @@ from expense_tracker.application.use_cases import (
 from expense_tracker.domain.exceptions import BusinessRuleError
 from expense_tracker.domain.rules import Category
 
-AUTHOR_NAME = "TU NOMBRE COMPLETO"
+AUTHOR_NAME = "Alex Vladimir Quecaña Ramos"
 
 
 def build_parser():
@@ -175,7 +175,7 @@ class CLI:
 
             output = {
                 "system": "Personal Expense Tracker",
-                "author": "Alex Vladimir Quecaña Ramos",
+                "author": AUTHOR_NAME,
                 "result": result,
             }
 
