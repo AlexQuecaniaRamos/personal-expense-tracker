@@ -1,0 +1,27 @@
+[project]
+name = "personal-expense-tracker"
+version = "0.1.0"
+description = "Personal expense tracker using Clean Architecture"
+requires-python = ">=3.12"
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+[tool.importlinter]
+root_package = "expense_tracker"
+[[tool.importlinter.contracts]]
+name = "Clean Architecture dependency rule"
+type = "layers"
+layers = [
+    "expense_tracker.infrastructure",
+    "expense_tracker.adapters",
+    "expense_tracker.application",
+    "expense_tracker.domain",
+]
